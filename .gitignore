@@ -1,3 +1,8 @@
 node_modules/
 .DS_Store
 .claude/
+
+# Build notes, kept local
+/CLAUDE.md
+/Shortcuts.md
+/rl_initialization_training_stability.md

@@ -4,7 +4,6 @@
 .
 ├── README.md                     What it is, screenshots, links
 ├── package.json                  npm scripts: start, test, literature (no dependencies)
-├── rl_initialization_training_stability.md   Project brief, decisions and changelog
 ├── site/                         The website, served as static files
 │   ├── index.html                Overview and key findings
 │   ├── literature.html           Literature review page
